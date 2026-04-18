@@ -1,0 +1,19 @@
+{
+  "name": "nrpc-client-example",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bunx tsc -p ./tsconfig.json",
+    "client": "bun ./src/client.ts"
+  },
+  "dependencies": {
+    "@nogg-aholic/nrpc": "latest"
+  },
+  "devDependencies": {
+    "@types/bun": "latest",
+    "cross-env": "^10.1.0",
+    "@types/node": "^25.5.2",
+    "typescript": "^6.0.2"
+  }
+}
